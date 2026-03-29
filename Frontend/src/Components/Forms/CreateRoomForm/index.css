@@ -1,0 +1,28 @@
+.box {
+  border: 1px solid #007bff;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.main-btn {
+  background: #007bff;
+  color: white;
+  width: 100%;
+}
